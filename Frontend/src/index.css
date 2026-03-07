@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  background-color:black;
+  color: white;
+  overflow-x: hidden;
+}
+
+button{
+  cursor: pointer;
+}
+
+/* Hide scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+
+.left-sidebar {
+  height: 100vh;
+  overflow-y: hidden;      /* No scroll by default */
+  overscroll-behavior: contain;
+  scroll-behavior: smooth; /* Prevent page scroll */
+}
+
+/* Enable scroll ONLY on hover */
+.left-sidebar:hover {
+  overflow-y: auto;
+}
+
+/* Optional smooth scroll */
+.left-sidebar {
+  scroll-behavior: smooth;
+}
+
+/* Optional modern scrollbar */
+.left-sidebar::-webkit-scrollbar {
+  width: 4px;
+  
+}
+
+@media (max-width: 1024px) {
+  .left-sidebar {
+    overflow-y: auto;
+  }
+}
+
+.left-sidebar::-webkit-scrollbar-thumb {
+  background: none;
+  border-radius: 10px;
+}
+
+.left-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
