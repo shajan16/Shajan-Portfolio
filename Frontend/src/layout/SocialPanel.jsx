@@ -26,7 +26,7 @@ export default function SocialPanel() {
 
       <motion.a
         whileHover={{ scale: 1.2 }}
-        href="shajanr16@gmail.com"
+        href="mailto:shajanr16@gmail.com"
         className="bg-yellow-500 text-black p-3 rounded-full block h-fit"
       >
         <Mail size={20} />
